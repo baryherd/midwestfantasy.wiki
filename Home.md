@@ -8,10 +8,12 @@ Let’s go.
 
 ## THE NOT WINNERS DIVISION
 
-The Not Winners Division is composed of the bottom 7 teams from last year’s league. As is usually the case, several teams from this division will return to the postseason while many others will languish here like Reading or Nottingham Forest, always hoping to break through to the big time.
+_The Not Winners Division is composed of the bottom 7 teams from last year’s league. As is usually the case, several teams from this division will return to the postseason while many others will languish here like Reading or Nottingham Forest, always hoping to break through to the big time._
 
 **7. My Mom Saved Eric’s Life (Matt R)**
 _2019: 715.8 Total Points (13th), 4-9 Record (T-11th)_
+
+![](https://user-images.githubusercontent.com/60373980/92783496-6fbe1580-f36b-11ea-93df-e6a1ec4010f9.png)
 
 I will give Matt credit for one thing – he’s a man of consistency. He keeps bringing back Drew Brees year after year (and Brees is good!). Similarly, he keeps finding ways to make the commissioner’s job difficult year after year. The last minute attempts to get into drafts are basically part of my regularly scheduled commissioner duties at this point.
 
@@ -31,4 +33,7 @@ A quarterback in Kliff Kingsbury’s offense might be able to help with that. Ky
 Running back is a problem though. Running out Raheem Mostert and following that up with David Montgomery as a top RB is a problem, and one only exacerbated by having almost no RB depth on the bench (Chris Thompson should regularly score but won’t blow anyone away). Additionally, the floor at QB is also low. Murray posted scores of 8, 8, 10, 10 and 12 in his last 5 games last year. That kind of production from such a highly drafted QB is worrisome.
 
 All told, there will probably be weeks this year where Murray and the WRs prop up the team to the tune of 70-80 points, but the floor is low enough that Grant likely will finish near the bottom of the league in points scored again.
+
+**5. Favre From Retiring (Jeff)**
+_2019: 801.6 Total Points (14th), 6-7 Record (8th)_
 
