@@ -26,6 +26,8 @@ Between below average running backs and an almost complete lack of depth at WR, 
 **6. Sioux City Siouxlanders (Grant)**
 _2019: 713.8 Total Points (14th), 7-6 Record (T-5th)_
 
+![](https://user-images.githubusercontent.com/60373980/92823479-f5a18700-f392-11ea-81c2-19283e5472c8.png)
+
 Grant pulled off one of the greatest terrible seasons in league history last year, parlaying a league low in points into a winning record. His games last year were the lowest scoring in the league as he faced the fewest total points against also. That kind of point luck is far from repeatable though, so scoring points is the goal for Grant this year.
 
 A quarterback in Kliff Kingsbury’s offense might be able to help with that. Kyler Murray is primed to improve significantly this year and the addition of DeAndre Hopkins will hopefully help him to that. On top of the QB, Grant may have the league’s best trio of wide receivers in Julio Jones, Kenny Golladay and DK Metcalf. A world certainly exists where Murray is a top 3 QB and each of those receivers finishes in the top 12 or 15 of WRs.
@@ -34,6 +36,23 @@ Running back is a problem though. Running out Raheem Mostert and following that 
 
 All told, there will probably be weeks this year where Murray and the WRs prop up the team to the tune of 70-80 points, but the floor is low enough that Grant likely will finish near the bottom of the league in points scored again.
 
-**5. Favre From Retiring (Jeff)**
+**5. The Rural Juror (Roberta)**
+_2019: 788.4 Total Points (T-9th), 4-9 Record (T-11th)_
+
+![](https://user-images.githubusercontent.com/60373980/92824049-9132f780-f393-11ea-8921-5a11cc1f0397.png)
+
+The graph above paints a scary picture of the last 7 years for Roberta. One playoff season in the first 5 of her tenure in the league was followed by finishes of 7th, 6th and 5th from 2011 to 2013. Then a slow decline began right around the time her kids began to talk. Correlation doesn't mean causation but try disproving that one.
+
+Roberta's chances this year again lay in the hands of [one of the best QBs in the league](https://www.espn.com/nfl/player/stats/_/id/14876/ryan-tannehill) and also her starter, Deshaun Watson. The receiving corps here is unspectacular yet effective. Allen Robinson finished as the 10th highest scoring WR last year and AJ Green could be similarly good with Joe Burrow replacing Andy Dalton. If the Titans continue to block well for Derrick Henry, Roberta could find a place in the playoffs.
+
+Things won't be easy for the Juror to make the playoffs though. There's a big question mark in her lineup at the second running back spot with Kareem Hunt. While there are several RBs on this roster, all but Henry sit 2nd on their own teams' depth charts. Additionally, the unspectacular nature of her WRs could also be her undoing, as the floor for Robinson, Green and Cooks could all be impacted by injury or poor QB play.
+
+Naturally, it would be good if these power rankings did not start with three Ryherds in the bottom spot, but the commissioner calls a spade a spade. With the right mix of one of the Rural Juror's RBs breaking out and the WR meeting expectations, perhaps this spade will be the ace.
+
+**4. Favre From Retiring (Jeff)**
 _2019: 801.6 Total Points (14th), 6-7 Record (8th)_
 
+![](https://user-images.githubusercontent.com/60373980/92823572-0fdb6500-f393-11ea-94c6-b39f14c07d34.png)
+
+Jeff has had his fair share of down years in recent past (and one VERY good year). Last year was more of the same. His 9th place finish was typical of him over the last few years. Perhaps expelling Leonard Fournette to the trash heap is the kind of change that pushes Jeff back into the playoffs.
+Jeff’s pickup of Miles Sanders late in the season last year was fruitful. Sanders was projected as a 1st rounder going into this year and Jeff has him as a 9th round pick. Additionally, Jeff sent a 4th rounder to Michael for DJ Moore and kept him too. In the draft Jeff stockpiled wide receivers (Davante Adams, Mike Evans, AND Tyler Lockett) and shouldn’t have any issues at the position this year. If those wide receivers boom along with another top 5 finish from Russ, Jeff might be cooking with playoff spices.
