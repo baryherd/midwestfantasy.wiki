@@ -106,3 +106,56 @@ With that wide receiver depth comes a lack of depth at running back though. Team
 All things considered, the commissioner feels really good about a return trip to the playoffs for Brian. He's an admirable drafter, shrewd manager and truly, his combined use of compassion and statistics as the league manager are without parallel.
 
 ## THE WINNERS DIVISION
+
+_The Winners Division is composed of the top 7 teams from last year’s league. As is usually the case, several teams from this division will return to the postseason while many others will fall from grace quickly like the Kansas City Royals or the Jacksonville Jaguars._
+
+**7. Spuds MacKenzie (Derek)**
+_2019: 788.4 Total Points (T-9th), 7-6 Record (T-5th)_
+
+![](https://user-images.githubusercontent.com/60373980/92930013-14416580-f407-11ea-9d04-ea2c78c4f4ba.png)
+
+Derek's last 5 years consisted of 4 top half finishes, 3 playoff appearances and a championship. That's gold, Jerry! His 2016 championship team is gone though, and with it go his cheap Le'Veon Bell and David Johnson contracts.
+
+In its place is a 2020 team that even the real Spuds MacKenzie might growl at. While the receivers on Derek's team are among the best in the Midwest (Tyreek Hill - Calvin Ridley - Zach Ertz - John Brown is a quality fourtet). On top of them, Derek obtained Matt Ryan in the 6th round. The Atlanta QB has finished as the number 2 at his position twice in the last 4 years. If he does it again then Spuds will be good.
+
+On the flip side, Matt Ryan has also finished 12th and 15th at QB in those other two years. That downside combined with running backs with low floors (the Colts announced they were planning on having Jonathan Taylor back up Marlon Mack) and this season could be a return to the bottom for Derek.
+
+While Spuds has some risk at running back and is obviously listed as the lowest amongst the Winners Division, the roster here is in the middle of the pack and in position for a wild card spot.
+
+**6. Real Men of Genius (David)**
+_2019: 922.4 Total Points (3rd), 10-3 Record (2nd)_
+
+![](https://user-images.githubusercontent.com/60373980/92946729-a3a54380-f41c-11ea-9481-5adb6c5506b7.png)
+
+Betting against David based on the above: bold.
+
+Betting against Patrick Mahomes: bold. Mahomes is the best QB in the league and most likely to be the highest scorer in our fantasy league.
+
+Betting against Michael Thomas: bold. Thomas led the league in catches last year and is most likely to do the same again.
+
+On top of that, David has Josh Jacobs locked in as his RB1, which is pretty solid given the QB and top WR he holds.
+
+Yet here we are. Placing the Real Men of Genius 6th in the division. What gives?
+
+Well folks, it's basically everything outside of those positions. As a prior holder of Devin Singletary, the commissioner advised that it doesn't seem like the Bills are completely in love with him (see Retiring, Favre From). Antonio Gibson is the hot name but he plays for Washington. So not the greatest at the RB position after Jacobs. The receivers though? Well, similar story. The Cardinals brought in DeAndre Hopkins which moves Christian Kirk down the pecking order. TJ Hockensen had 13 fantasy points in his debut game last year. Then he scored 19 points ... the rest of the entire season. Mecole Hardman appears to be roughly the 5th or 6th option in the Chiefs attack.
+
+This may well be the spiciest take in the power rankings and certainly one that David himself may scoff at. There are cracks in the Genius foundations that may just yield a 4th ever season for him outside of the playoffs.
+
+**5. KC Crazy Klepto Cosmonauts (Lee)**
+_2019: 868.4 Total Points (6th), 8-5 Record (T-3rd)_
+
+![](https://user-images.githubusercontent.com/60373980/92952051-f256db80-f424-11ea-956d-cf4dd335a01f.png)
+
+Lee's highs are the highest (4 championships in 15 years) and his lows are some of the lowest (4 times in the bottom 3 of the league [that's more than Jeff]). That variance seems much more palpable than consistently finishing middle-high but never breaking through (see Champs, Chapel Hill or Son, It's a Tie). What will it be for the Cosmonauts this year?
+
+Start at running back. Lee brings back Alvin Kamara (a commissioner's gift) and Todd Gurley (kind of a commissioner's gift?). Add the appropriately rated Chris Carson to the fold (perhaps underrated as he finished 10th in points last year) and the always solid James White and that's a quality running back team. The wide receivers are also good (Godwin was 2nd in points last year, Keenan Allen was 13th) and there's plenty of upside toward another championship run.
+
+There is a floor problem though. Each of Kamara and Gurley had injury issues last year. Allen could be held back by the change of QB from Rivers to Tyrod Taylor. Matt Stafford is in the good-not-great area of the QB field. If Stafford gets hurt, Lee's backup is Baker Mayfield (a commissioner favorite) who underwhelmed last year after much hype.
+
+The pieces are there for another high variance season. But that's a good thing. The goal of fantasy football is to win, not be average. Lee's history of blasting home run seasons followed by flaming out puts him in the record books, while others wallow in the sty of anonymity. 
+
+**4. It's a Tie Son (Tom)**
+_2019: 878.4 Total Points (5th), 7-6 Record (T-5th)_
+
+![](https://user-images.githubusercontent.com/60373980/92953639-b2ddbe80-f427-11ea-9084-9519677690a2.png)
+
