@@ -159,3 +159,57 @@ _2019: 878.4 Total Points (5th), 7-6 Record (T-5th)_
 
 ![](https://user-images.githubusercontent.com/60373980/92953639-b2ddbe80-f427-11ea-9084-9519677690a2.png)
 
+Tom remains as close to the Buffalo Bills of our league as one can get. His nine playoff appearances in 15 years are among the most in the league and he has two championship appearances to boot. Alas, he lives in the world of champion free managers (whom among us?). Last year he ran into the Lamar Jackson / Christian McCaffrey juggernaut in the semi finals and is going to be looking for revenge this year.
+
+Son's roster starts with a commissioner favorite - two top 15 running backs (the threshold here varies based on the manager. The commissioner likes all good running backs). Saquon Barkley is a bona fide stud and James Conner is no slouch. The receivers look ready to shine also. George Kittle is part of the TE1a and TE1b pair with Travis Kelce and Courtland Sutton / Robert Woods and his two Giants receivers are all business without the accolades (Sutton perhaps not). If there's a quarterback who is due some positive regression it's Jared Goff who was 3rd in the league in passing yards yet only managed 22 TDs.
+
+But Goff might not see that positive regression. It's possible his peak was a couple years ago and the novelty of the Sean McVay passing attack just might not cut it anymore. And speaking of QBs, Courtland Sutton is relying on perhaps the worst starting QB in the NFL while Robert Woods is catching passes from the aforementioned Goff.
+
+If Barkley and Conner stay healthy and Le'Veon Bell returns to his Pittsburgh level of play, Tom's team will be a force this year.
+
+One note: Tom is the only member of the league to have never lived in Iowa, yet is the only one with both an Iowa State Cyclone and an Iowa Hawkeye on his team. This excludes Michael's team whose Bills defense has one of each.
+
+**3. LUG NUT (Matt C)**
+_2019: 910.4 Total Points (4th), 7-6 Record (T-5th)_
+
+![](https://user-images.githubusercontent.com/60373980/92955628-1e755b00-f42b-11ea-9284-fde03761b1dc.png)
+
+Matt still has the greatest 3-year run in league history and that likely won't change for a while. The best record for each year, over 940 points every season and two championships. Truly, he is to our league what Texas football circa mid-2000s was to the Big 12 conference.
+
+And much like Texas football there's always hype for LUG NUT! Aaron Jones. Nick Chubb. Gronk! Note the two top tier running backs. You know why Matt's team is in this spot. The commissioner fallacy of always getting heart eyes for fantastic runners. Those runners took Matt to the championship game last year, only to be tossed aside by his former college roommate. The floor that NUT's WRs provide is solid - both Thielen and Diggs should garner plenty of targets (Thielen because he's the last man standing and Diggs because Buffalo isn't trading a 1st for a guy they don't plan to target).
+
+But also like Texas football a world of catastrophic mediocrity exists for LUG NUT. For one, Kirk Cousins is less than spectacular. For two, Kirk Cousins is pretty average as a fantasy QB. And for three, Thielen might be getting old and now Stefon Diggs has to catch passes from an inaccurate QB in Josh Allen. Nick Chubb might not even be the best running back on his own team and Aaron Jones just watched the Packers draft another running back in the second round of this year's draft.
+
+Even if those running backs cede time to younger or better running backs as the season progresses, LUG NUT will likely put up enough wins early on to make another postseason run.
+
+**2. Santa Fe Diablos (Jason)**
+_2019: 971.2 Total Points (2nd), 11-2 Record (1st)_
+
+![](https://user-images.githubusercontent.com/60373980/92958381-c0974200-f42f-11ea-97e8-ca7cbc2b418d.png)
+
+Jason is doing a "reverse Eric" with his trend upward. Five bottom-4 finishes in his first eight seasons followed by a sharp rise over the last few years finally brought Jason into contender discussion. 
+
+That rise coincided with the initial acquisition of Ezekiel Elliott. Zeke's perennial position as a top-5 running back paired with Travis Kelce's 1,000 yards per season has Los Diablos in a good position going into 2020. Add in some quality receivers in TY Hilton (a perfect fit with Philip Rivers in Indianapolis), Sterling Shepard and Julian Edelman and Jason is in a comfortable spot.
+
+![](https://media1.tenor.com/images/a8996719f2257c44252201225330d8b1/tenor.gif)
+
+But don't get too comfortable! Zeke has been injury prone the last few years and advanced analytics show that Tony Pollard might even be a better running back. Jason's second running back is Leonard Fournette. The commissioner has incredibly strong feelings about Leonard Fournette's effectiveness. And, as Jason well knows, TY Hilton had a fragile season last year and it could very easily happen again. Oh, and Josh Allen is a not-good-quarterback-who-is-a-good-fantasy-QB and if the wheels fall off there Jason will need to manage that in a hurry.
+
+Things are looking bright for the Demons from St. Iron. Is this the year he can finally break through with a championship?
+
+Let's go to the tape:
+
+![](https://media1.tenor.com/images/c4f7d62d0e5013ecbe646d9bfec95018/tenor.gif)
+
+**1. The Real Awesome-O (Michael)**
+_2019: 1088.4 Total Points (1st), 8-5 Record (T-3rd)_
+
+![](https://user-images.githubusercontent.com/60373980/92959593-b8400680-f431-11ea-8710-ceb21ec25af7.png)
+
+Let's keep this short. Michael's team is awesome. He finishes in the top 3 as often as he finishes anywhere else. He has the best running back in fantasy football and a top-2 quarterback too. He added Austin Ekeler and some good wide receiver options to a team that also has Mark Andrews. Clearly, a team like this can't fail. Good season everyone. Congrats on the 2020 championship, Michael.
+
+![](https://media.giphy.com/media/3o6fIUOohyg4yegu1G/giphy.gif)
+
+Michael's top wide receiver is a JACKSONVILLE JAGUAR. His RB2 has Tyrod Taylor at QB and his RB3 is listed as RB3 on his own team's depth chart! McCaffrey probably declines a bit (because it would be very hard to maintain that productivity more than anything). Do you feel that? Ah yes, the cracks in the foundation. Don't get cozy, Michael.
+
+But for real, if Michael doesn't make the playoffs it would be a surprise.
