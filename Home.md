@@ -86,3 +86,8 @@ That ... is a bad trend. Make a line from the first three seasons to the most re
 
 Right?
 
+Well team Danza is set for a good year. Starting at running back, Eric has two RBs who finished last year in the top 12 and seem poised to do so again. Anytime someone has a couple top RBs their chances of being in the upper part of the standings already starts high. Add in Dak (finished as the 3rd highest scoring QB last year) and there's potential for a very high finish this year. Four lottery ticket running backs could turn up big returns as well.
+
+Those wide receivers though. A bit rough there. McLaurin and Sanders are fine, but they finished outside the top 20 last year and this is certainly a position that could hinder success for Eric. If those WRs don't perform well and Dalvin Cook either holds out or gets injured then team Danza could find himself looking up at the league leaders again.
+
+The core is there. Some good management (find a wide receiver quickly!) and health for Cook should be enough to get Eric back into the playoffs for the first time since 2015.
