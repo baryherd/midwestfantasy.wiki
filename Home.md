@@ -23,7 +23,7 @@ That said, there’s a few too many negatives here. The running backs have the e
 
 Between below average running backs and an almost complete lack of depth at WR, I expect Matt to finish with the fewest points scored in the league.
 
-**6. Sioux City Siouxlanders (Grant)**
+**6. Angelslo Angry Anglers (Grant)**
 _2019: 713.8 Total Points (14th), 7-6 Record (T-5th)_
 
 ![](https://user-images.githubusercontent.com/60373980/92823479-f5a18700-f392-11ea-81c2-19283e5472c8.png)
@@ -49,10 +49,40 @@ Things won't be easy for the Juror to make the playoffs though. There's a big qu
 
 Naturally, it would be good if these power rankings did not start with three Ryherds in the bottom spot, but the commissioner calls a spade a spade. With the right mix of one of the Rural Juror's RBs breaking out and the WR meeting expectations, perhaps this spade will be the ace.
 
+![](https://64.media.tumblr.com/84b214f296291d84060fea825bb6f335/tumblr_myf0j64Rq91ssw1iso1_500.gif)
+
+
 **4. Favre From Retiring (Jeff)**
-_2019: 801.6 Total Points (14th), 6-7 Record (8th)_
+_2019: 801.6 Total Points (8th), 6-7 Record (9th)_
 
 ![](https://user-images.githubusercontent.com/60373980/92823572-0fdb6500-f393-11ea-94c6-b39f14c07d34.png)
 
 Jeff has had his fair share of down years in recent past (and one VERY good year). Last year was more of the same. His 9th place finish was typical of him over the last few years. Perhaps expelling Leonard Fournette to the trash heap is the kind of change that pushes Jeff back into the playoffs.
-Jeff’s pickup of Miles Sanders late in the season last year was fruitful. Sanders was projected as a 1st rounder going into this year and Jeff has him as a 9th round pick. Additionally, Jeff sent a 4th rounder to Michael for DJ Moore and kept him too. In the draft Jeff stockpiled wide receivers (Davante Adams, Mike Evans, AND Tyler Lockett) and shouldn’t have any issues at the position this year. If those wide receivers boom along with another top 5 finish from Russ, Jeff might be cooking with playoff spices.
+Jeff’s pickup of Miles Sanders late in the season last year was fruitful. Sanders was projected as a 1st rounder going into this year and Jeff has him as a 9th round pick. Additionally, Jeff sent a 4th rounder to Michael for DJ Moore and kept him too. In the draft Jeff stockpiled wide receivers (Davante Adams, Mike Evans, AND Tyler Lockett [we call him TRADE BAIT]) and shouldn’t have any issues at the position this year. If those wide receivers boom along with another top 5 finish from Russ, Jeff might be cooking with playoff spices.
+
+But, like, Jeff has 2 RBs on his roster. TWO. And one of them might not even be the starter on his own team. That's not necessarily a problem but the chances of this not being a problem are <1%. In attempting to identify two strengths and two weaknesses for each team, I wrote "2nd running back" for Retiring and then "just running back in general" after that. That's where things are for Jeff. Things aren't impossible for him, but Zack Moss needs to be a hit and Jeff needs to find some help on waivers. 
+
+It's within the realm of possibility that Jeff succeeds at this plan, but the last few years say that isn't likely. Perhaps he can spend some of that time away from work planning how to make this happen.
+
+**3. Chapel Hill Champs (Dennis)**
+_2019: 806 Total Points (7th), 4-9 Record (T-11th)_
+
+![](https://user-images.githubusercontent.com/60373980/92848054-77071280-f3af-11ea-9dea-7b3849f372da.png)
+
+Dennis has had an odd numbered finish in the league each of the last 10 years. While none of those resulted in a championship he does have 5 playoff appearances over that time to talk about. 
+
+This year the Champs bring back DeAndre Hopkins again, although now he's in Arizona instead of Houston. The receivers are the strength of Dennis's team as he also has Jarvis Landry (perennially underrated) and Juju Smith-Schuster. Dennis's RBs aren't too shabby either, at least in terms of potential. Mark Ingram finished 6th in points last year and Ronald Jones is on America's New Favorite Team (the Buccaneers) and could provide some big points if their offense meets their high expectations.
+
+Conversely, there's a potential for issues with Dennis's QBs. Both Roethlisberger and Cam Newton are coming of elbow and foot injuries. And while I like the "not too flashy" names at running back, there is a low floor here where Ronald Jones loses carries to Leonard Fournette and Mark Ingram cedes work to JK Dobbins. 
+
+While those are concerns, there's a reason the Champs of Chapel Hill are ranked 3rd in the division - there's quality at every position here and a chance to make it back into the 3rd or 5th overall regular season standings.
+
+**2. Hold Me Closer Tony Danza (Eric)**
+_2019: 775.2 Total Points (12th), 3-10 Record (14th)_
+
+![](https://user-images.githubusercontent.com/60373980/92850496-1cbb8100-f3b2-11ea-9f8a-632059c22cc5.png)
+
+That ... is a bad trend. Make a line from the first three seasons to the most recent and things don't look great for Eric. But hey, if you finish 14th, you can't get any worse.
+
+Right?
+
