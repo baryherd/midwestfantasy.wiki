@@ -1,4 +1,4 @@
-The 2020 NFL season is here! Tonight kicks off the season with a playoff rematch between the Houston Texans and the Kansas City Chiefs. And with the kickoff, at least 2 QBs, 2 RBs, 2 WRs, 1 TE and 1 kicker will be locked into lineups.  While many of you will be watching from the sidelines (or not watching, or not reading this, or you didn’t even know you had a team [Grant]) I’m excited to see how my shiny new RB Clyde Edwards-Helaire performs. The last time a Chiefs rookie running back took the stage in a Week 1 prime time game, Kareem Hunt torched the Patriots for 246 total yards and 3 total touchdowns. Here’s to hoping the new guy can do even better.
+The 2020 NFL season is here! Tonight kicks off the season with a playoff rematch between the Houston Texans and the Kansas City Chiefs. And with the kickoff, at least 2 QBs, 2 RBs, 2 WRs, 1 TE and 1 kicker will be locked into lineups.  While many of you will be watching from the sidelines (or not watching, or not reading this, or you didn’t even know you had a team [Grant]) I’m excited to see how my shiny new RB Clyde Edwards-Helaire performs. The last time a Chiefs rookie running back took the stage in a Week 1 prime time game, Kareem Hunt torched the Patriots for 246 total yards and 3 total touchdowns. CEH did pretty dang well against the Texans already. Here’s to hoping the new guy can do even better than Hunt.
 
 ![](https://media1.tenor.com/images/80fc0d3eab39c6f8c30de89cc38daf37/tenor.gif)
 
@@ -196,10 +196,6 @@ That rise coincided with the initial acquisition of Ezekiel Elliott. Zeke's pere
 But don't get too comfortable! Zeke has been injury prone the last few years and advanced analytics show that Tony Pollard might even be a better running back. Jason's second running back is Leonard Fournette. The commissioner has incredibly strong feelings about Leonard Fournette's effectiveness. And, as Jason well knows, TY Hilton had a fragile season last year and it could very easily happen again. Oh, and Josh Allen is a not-good-quarterback-who-is-a-good-fantasy-QB and if the wheels fall off there Jason will need to manage that in a hurry.
 
 Things are looking bright for the Demons from St. Iron. Is this the year he can finally break through with a championship?
-
-Let's go to the tape:
-
-![](https://media1.tenor.com/images/c4f7d62d0e5013ecbe646d9bfec95018/tenor.gif)
 
 **1. The Real Awesome-O (Michael)**
 _2019: 1088.4 Total Points (1st), 8-5 Record (T-3rd)_
