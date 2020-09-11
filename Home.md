@@ -91,3 +91,18 @@ Well team Danza is set for a good year. Starting at running back, Eric has two R
 Those wide receivers though. A bit rough there. McLaurin and Sanders are fine, but they finished outside the top 20 last year and this is certainly a position that could hinder success for Eric. If those WRs don't perform well and Dalvin Cook either holds out or gets injured then team Danza could find himself looking up at the league leaders again.
 
 The core is there. Some good management (find a wide receiver quickly!) and health for Cook should be enough to get Eric back into the playoffs for the first time since 2015.
+
+**1. Mega Man Dalarion (Brian)**
+_2019: 787.2 Total Points (11th), 5-8 Record (10th)_
+
+![](https://user-images.githubusercontent.com/60373980/92855791-4d9eb480-f3b8-11ea-9c72-54b0c8d0ff1c.png)
+
+After a five year playoff run that culminated in consecutive championship defeats, Brian returned to the dark place that is not the playoffs. One hopes this isn't a repeat of the 2009-2013 playoff drought.
+
+Our commissioner does not think it is such a return. In trading a 4th round pick for Kenyan Drake and drafting Clyde Edwards-Helaire (he looked good Thursday!) Brian has two pre-season top-12 running backs (Eric and Brian doing this well). On top of that, he kept some solid WRs in AJ Brown and Marquise Brown (hereby known as the Browns) and also took Amari Cooper, Cooper Kupp and Will Fuller in the first several rounds of the draft. That is some DEPTH.
+
+With that wide receiver depth comes a lack of depth at running back though. Team Dalorian has only two other running backs, and they're either a 2nd string rookie or a Jaguar. Neither is ideal. Add that to a below average quarterback situation (Wentz did finish 9th last year!) and there's certainly a possibility for struggles here.
+
+All things considered, the commissioner feels really good about a return trip to the playoffs for Brian. He's an admirable drafter, shrewd manager and truly, his combined use of compassion and statistics as the league manager are without parallel.
+
+## THE WINNERS DIVISION
